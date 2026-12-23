@@ -1,7 +1,7 @@
 {
   "meta": {
     "schema_version": "4.8-global-latest",
-    "generated_at": "2026-12-22T13:07:02+00:00",
+    "generated_at": "2026-12-23T00:10:21+00:00",
     "timezone": "Asia/Taipei",
     "market_views": [
       "taiwan",
@@ -72,26 +72,26 @@
     "date": "2026-12-22",
     "usdtwd": 33.12,
     "usdtwd_date": "2026-12-22",
-    "dxy": 106.145,
-    "dxy_date": "2026-12-21",
+    "dxy": 106.126,
+    "dxy_date": "2026-12-22",
     "vix": 17.0,
     "vix_date": "2026-12-21",
     "vix_change_pct": -2.243,
     "sp500": 7349.16,
     "sp500_date": "2026-12-21",
     "sp500_change_pct": 0.655,
-    "nasdaq": 25017.283,
-    "nasdaq_date": "2026-12-21",
-    "nasdaq_change_pct": 0.519,
+    "nasdaq": 24745.98,
+    "nasdaq_date": "2026-12-22",
+    "nasdaq_change_pct": -1.084,
     "dow": 49799.828,
     "dow_date": "2026-12-21",
     "dow_change_pct": 0.454,
-    "sox": 10125.616,
-    "sox_date": "2026-12-21",
-    "sox_change_pct": -0.675,
-    "us10y": 5.01,
-    "us10y_date": "2026-12-21",
-    "us10y_change_bp": 3.1
+    "sox": 9662.635,
+    "sox_date": "2026-12-22",
+    "sox_change_pct": -4.572,
+    "us10y": 5.011,
+    "us10y_date": "2026-12-22",
+    "us10y_change_bp": 0.1
   },
   "current": {
     "taiex": 38667.49,
@@ -111,36 +111,36 @@
     "foreign_net_100m": -158.109,
     "foreign_20d_sum_100m": -2415.441,
     "usdtwd": 33.12,
-    "dxy": 106.145,
+    "dxy": 106.126,
     "vix": 17.0,
     "vix_change_pct": -2.243,
     "sp500": 7349.16,
     "sp500_change_pct": 0.655,
-    "nasdaq": 25017.283,
-    "nasdaq_change_pct": 0.519,
+    "nasdaq": 24745.98,
+    "nasdaq_change_pct": -1.084,
     "dow": 49799.828,
     "dow_change_pct": 0.454,
-    "sox": 10125.616,
-    "sox_change_pct": -0.675,
+    "sox": 9662.635,
+    "sox_change_pct": -4.572,
     "outflow_pressure_score": null,
     "market_temperature": null,
     "maintenance_percentile": null,
-    "us10y": 5.01,
-    "us10y_change_bp": 3.1,
+    "us10y": 5.011,
+    "us10y_change_bp": 0.1,
     "usdtwd_date": "2026-12-22",
-    "dxy_date": "2026-12-21",
+    "dxy_date": "2026-12-22",
     "vix_date": "2026-12-21",
     "sp500_date": "2026-12-21",
-    "nasdaq_date": "2026-12-21",
+    "nasdaq_date": "2026-12-22",
     "dow_date": "2026-12-21",
-    "sox_date": "2026-12-21",
-    "us10y_date": "2026-12-21",
+    "sox_date": "2026-12-22",
+    "us10y_date": "2026-12-22",
     "usdtwd_20d_change_pct": 0.55,
-    "dxy_20d_change_pct": 1.749,
+    "dxy_20d_change_pct": 2.231,
     "sp500_20d_change_pct": 6.349,
-    "nasdaq_20d_change_pct": 10.609,
+    "nasdaq_20d_change_pct": 2.725,
     "dow_20d_change_pct": 3.432,
-    "sox_20d_change_pct": 20.42,
+    "sox_20d_change_pct": 0.778,
     "date": "2026-12-22"
   },
   "markets": {
@@ -12351,11 +12351,11 @@
       "latest": {
         "sp500": 7349.16,
         "sp500_change_pct": 0.655,
-        "nasdaq": 25017.283,
+        "nasdaq": 25017.279,
         "nasdaq_change_pct": 0.519,
         "dow": 49799.828,
         "dow_change_pct": 0.454,
-        "sox": 10125.616,
+        "sox": 10125.62,
         "sox_change_pct": -0.675,
         "vix": 17.0,
         "vix_change_pct": -2.243,
@@ -63340,11 +63340,11 @@
           "date": "2026-12-22",
           "sp500": 7349.16,
           "sp500_change_pct": 0.655,
-          "nasdaq": 25017.283,
+          "nasdaq": 25017.279,
           "nasdaq_change_pct": 0.519,
           "dow": 49799.828,
           "dow_change_pct": 0.454,
-          "sox": 10125.616,
+          "sox": 10125.62,
           "sox_change_pct": -0.675,
           "vix": 17.0,
           "vix_change_pct": -2.243,
@@ -63390,7 +63390,7 @@
       ],
       "latest": {
         "usdtwd": 33.12,
-        "dxy": 106.145,
+        "dxy": 106.16,
         "us10y": 5.01,
         "us10y_change_bp": 3.1,
         "outflow_pressure_score": null
@@ -73103,7 +73103,7 @@
         {
           "date": "2026-12-22",
           "usdtwd": 33.12,
-          "dxy": 106.145,
+          "dxy": 106.16,
           "us10y": 5.01,
           "us10y_change_bp": 3.1,
           "outflow_pressure_score": null
@@ -73137,11 +73137,11 @@
         "taiex": 38667.49,
         "tsmc": 2145.0,
         "sp500": 7349.16,
-        "nasdaq": 25017.283,
-        "sox": 10125.616,
+        "nasdaq": 25017.279,
+        "sox": 10125.62,
         "vix": 17.0,
         "usdtwd": 33.12,
-        "dxy": 106.145,
+        "dxy": 106.16,
         "us10y": 5.01,
         "foreign_20d_sum_100m": -2415.441,
         "outflow_pressure_score": null,
@@ -101060,11 +101060,11 @@
           "taiex": 38667.49,
           "tsmc": 2145.0,
           "sp500": 7349.16,
-          "nasdaq": 25017.283,
-          "sox": 10125.616,
+          "nasdaq": 25017.279,
+          "sox": 10125.62,
           "vix": 17.0,
           "usdtwd": 33.12,
-          "dxy": 106.145,
+          "dxy": 106.16,
           "us10y": 5.01,
           "foreign_20d_sum_100m": -2415.441,
           "outflow_pressure_score": null,
@@ -101099,16 +101099,16 @@
     "foreign_net_100m": -158.109,
     "foreign_20d_sum_100m": -2415.441,
     "usdtwd": 33.12,
-    "dxy": 106.145,
+    "dxy": 106.16,
     "vix": 17.0,
     "vix_change_pct": -2.243,
     "sp500": 7349.16,
     "sp500_change_pct": 0.655,
-    "nasdaq": 25017.283,
+    "nasdaq": 25017.279,
     "nasdaq_change_pct": 0.519,
     "dow": 49799.828,
     "dow_change_pct": 0.454,
-    "sox": 10125.616,
+    "sox": 10125.62,
     "sox_change_pct": -0.675,
     "outflow_pressure_score": null,
     "market_temperature": null,
@@ -101260,7 +101260,7 @@
         },
         "dxy": {
           "label": "DXY",
-          "value": 0.048
+          "value": 0.046
         },
         "vix": {
           "label": "VIX",
@@ -101298,7 +101298,7 @@
         },
         "dxy": {
           "label": "DXY",
-          "value": 0.092
+          "value": 0.091
         },
         "vix": {
           "label": "VIX",
@@ -101336,7 +101336,7 @@
         },
         "dxy": {
           "label": "DXY",
-          "value": -0.073
+          "value": -0.074
         },
         "vix": {
           "label": "VIX",
@@ -101360,19 +101360,7 @@
         "level": "warning",
         "category": "rates",
         "evidence": {
-          "us10y": 5.01
-        }
-      },
-      {
-        "id": "taiex_sox_divergence",
-        "title": "台股與半導體指數走勢出現分化",
-        "message": "台股近20日 -3.6%，SOX +20.4%。台股科技權重高，兩者明顯分化時值得特別追蹤。",
-        "level": "watch",
-        "category": "cross_market",
-        "evidence": {
-          "taiex_20d_change_pct": -3.63,
-          "sox_20d_change_pct": 20.42,
-          "gap_pct_points": -24.05
+          "us10y": 5.011
         }
       },
       {
@@ -180931,19 +180919,19 @@
         "y_label": "美元指數",
         "latest": {
           "20": {
-            "correlation": 0.047777,
+            "correlation": 0.046462,
             "samples": 20
           },
           "60": {
-            "correlation": 0.090756,
+            "correlation": 0.090344,
             "samples": 60
           },
           "120": {
-            "correlation": -0.066256,
+            "correlation": -0.066573,
             "samples": 120
           },
           "252": {
-            "correlation": -0.151723,
+            "correlation": -0.151918,
             "samples": 252
           }
         },
@@ -186039,7 +186027,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": 0.047777
+              "correlation": 0.046462
             }
           ],
           "60": [
@@ -190973,7 +190961,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": 0.090756
+              "correlation": 0.090344
             }
           ],
           "120": [
@@ -195667,7 +195655,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": -0.066256
+              "correlation": -0.066573
             }
           ],
           "252": [
@@ -199833,7 +199821,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": -0.151723
+              "correlation": -0.151918
             }
           ]
         },
@@ -218329,7 +218317,7 @@
         "y_label": "Nasdaq",
         "latest": {
           "20": {
-            "correlation": 0.750886,
+            "correlation": 0.750887,
             "samples": 20
           },
           "60": {
@@ -223329,7 +223317,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": 0.750886
+              "correlation": 0.750887
             }
           ],
           "60": [
@@ -255295,7 +255283,7 @@
         "y_label": "費城半導體",
         "latest": {
           "20": {
-            "correlation": 0.727912,
+            "correlation": 0.727911,
             "samples": 20
           },
           "60": {
@@ -260295,7 +260283,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": 0.727912
+              "correlation": 0.727911
             }
           ],
           "60": [
@@ -292693,7 +292681,7 @@
         "y_label": "美國10年期殖利率",
         "latest": {
           "20": {
-            "correlation": 0.223059,
+            "correlation": 0.223058,
             "samples": 20
           },
           "60": {
@@ -297693,7 +297681,7 @@
             },
             {
               "date": "2026-12-22",
-              "correlation": 0.223059
+              "correlation": 0.223058
             }
           ],
           "60": [
@@ -350958,19 +350946,19 @@
         "y_label": "美元指數",
         "latest": {
           "20": {
-            "correlation": -0.023017,
+            "correlation": -0.022667,
             "samples": 20
           },
           "60": {
-            "correlation": -0.021901,
+            "correlation": -0.021549,
             "samples": 60
           },
           "120": {
-            "correlation": -0.112602,
+            "correlation": -0.112405,
             "samples": 120
           },
           "252": {
-            "correlation": -0.246666,
+            "correlation": -0.246583,
             "samples": 252
           }
         },
@@ -356310,7 +356298,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.023017
+              "correlation": -0.022667
             }
           ],
           "60": [
@@ -361488,7 +361476,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.021901
+              "correlation": -0.021549
             }
           ],
           "120": [
@@ -366426,7 +366414,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.112602
+              "correlation": -0.112405
             }
           ],
           "252": [
@@ -370836,7 +370824,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.246666
+              "correlation": -0.246583
             }
           ]
         },
@@ -390740,19 +390728,19 @@
         "y_label": "美國10年期殖利率",
         "latest": {
           "20": {
-            "correlation": 0.458459,
+            "correlation": 0.584068,
             "samples": 20
           },
           "60": {
-            "correlation": 0.46805,
+            "correlation": 0.478943,
             "samples": 60
           },
           "120": {
-            "correlation": 0.222548,
+            "correlation": 0.223203,
             "samples": 120
           },
           "252": {
-            "correlation": -0.013991,
+            "correlation": -0.016331,
             "samples": 252
           }
         },
@@ -396092,7 +396080,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.458459
+              "correlation": 0.458458
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.584068
             }
           ],
           "60": [
@@ -401271,6 +401263,10 @@
             {
               "date": "2026-12-21",
               "correlation": 0.46805
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.478943
             }
           ],
           "120": [
@@ -406209,6 +406205,10 @@
             {
               "date": "2026-12-21",
               "correlation": 0.222548
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.223203
             }
           ],
           "252": [
@@ -410619,10 +410619,14 @@
             {
               "date": "2026-12-21",
               "correlation": -0.013991
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": -0.016331
             }
           ]
         },
-        "latest_date": "2026-12-21"
+        "latest_date": "2026-12-22"
       },
       "nasdaq_dxy": {
         "x": "nasdaq",
@@ -410631,19 +410635,19 @@
         "y_label": "美元指數",
         "latest": {
           "20": {
-            "correlation": 0.066217,
+            "correlation": -0.092839,
             "samples": 20
           },
           "60": {
-            "correlation": 0.076567,
+            "correlation": 0.08268,
             "samples": 60
           },
           "120": {
-            "correlation": -0.05672,
+            "correlation": -0.063323,
             "samples": 120
           },
           "252": {
-            "correlation": -0.212554,
+            "correlation": -0.213598,
             "samples": 252
           }
         },
@@ -415983,7 +415987,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.066217
+              "correlation": 0.066284
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": -0.092839
             }
           ],
           "60": [
@@ -421161,7 +421169,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.076567
+              "correlation": 0.07683
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.08268
             }
           ],
           "120": [
@@ -426099,7 +426111,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.05672
+              "correlation": -0.056604
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": -0.063323
             }
           ],
           "252": [
@@ -430509,11 +430525,15 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.212554
+              "correlation": -0.212514
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": -0.213598
             }
           ]
         },
-        "latest_date": "2026-12-21"
+        "latest_date": "2026-12-22"
       },
       "dow_vix": {
         "x": "dow",
@@ -470304,19 +470324,19 @@
         "y_label": "美元指數",
         "latest": {
           "20": {
-            "correlation": -0.235651,
+            "correlation": -0.235521,
             "samples": 20
           },
           "60": {
-            "correlation": -0.257922,
+            "correlation": -0.257731,
             "samples": 60
           },
           "120": {
-            "correlation": -0.269978,
+            "correlation": -0.269848,
             "samples": 120
           },
           "252": {
-            "correlation": -0.298148,
+            "correlation": -0.298094,
             "samples": 252
           }
         },
@@ -475656,7 +475676,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.235651
+              "correlation": -0.235521
             }
           ],
           "60": [
@@ -480834,7 +480854,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.257922
+              "correlation": -0.257731
             }
           ],
           "120": [
@@ -485772,7 +485792,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.269978
+              "correlation": -0.269848
             }
           ],
           "252": [
@@ -490182,7 +490202,7 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.298148
+              "correlation": -0.298094
             }
           ]
         },
@@ -510086,19 +510106,19 @@
         "y_label": "美國10年期殖利率",
         "latest": {
           "20": {
-            "correlation": 0.419025,
+            "correlation": 0.496138,
             "samples": 20
           },
           "60": {
-            "correlation": 0.488977,
+            "correlation": 0.494145,
             "samples": 60
           },
           "120": {
-            "correlation": 0.29811,
+            "correlation": 0.300825,
             "samples": 120
           },
           "252": {
-            "correlation": 0.070421,
+            "correlation": 0.06838,
             "samples": 252
           }
         },
@@ -515439,6 +515459,10 @@
             {
               "date": "2026-12-21",
               "correlation": 0.419025
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.496138
             }
           ],
           "60": [
@@ -520617,6 +520641,10 @@
             {
               "date": "2026-12-21",
               "correlation": 0.488977
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.494145
             }
           ],
           "120": [
@@ -525555,6 +525583,10 @@
             {
               "date": "2026-12-21",
               "correlation": 0.29811
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.300825
             }
           ],
           "252": [
@@ -529964,11 +529996,15 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.070421
+              "correlation": 0.070422
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.06838
             }
           ]
         },
-        "latest_date": "2026-12-21"
+        "latest_date": "2026-12-22"
       },
       "sox_dxy": {
         "x": "sox",
@@ -529977,19 +530013,19 @@
         "y_label": "美元指數",
         "latest": {
           "20": {
-            "correlation": 0.209174,
+            "correlation": 0.110589,
             "samples": 20
           },
           "60": {
-            "correlation": 0.200705,
+            "correlation": 0.206888,
             "samples": 60
           },
           "120": {
-            "correlation": 0.061916,
+            "correlation": 0.044341,
             "samples": 120
           },
           "252": {
-            "correlation": -0.10592,
+            "correlation": -0.106081,
             "samples": 252
           }
         },
@@ -535329,7 +535365,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.209174
+              "correlation": 0.208794
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.110589
             }
           ],
           "60": [
@@ -540507,7 +540547,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.200705
+              "correlation": 0.20073
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.206888
             }
           ],
           "120": [
@@ -545445,7 +545489,11 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": 0.061916
+              "correlation": 0.061878
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": 0.044341
             }
           ],
           "252": [
@@ -549855,11 +549903,15 @@
             },
             {
               "date": "2026-12-21",
-              "correlation": -0.10592
+              "correlation": -0.105971
+            },
+            {
+              "date": "2026-12-22",
+              "correlation": -0.106081
             }
           ]
         },
-        "latest_date": "2026-12-21"
+        "latest_date": "2026-12-22"
       }
     },
     "rankings": {
@@ -549882,14 +549934,14 @@
           {
             "pair": "taiex_nasdaq",
             "label": "加權指數 / Nasdaq",
-            "correlation": 0.750886,
+            "correlation": 0.750887,
             "samples": 20,
             "date": "2026-12-22"
           },
           {
             "pair": "taiex_sox",
             "label": "加權指數 / 費城半導體",
-            "correlation": 0.727912,
+            "correlation": 0.727911,
             "samples": 20,
             "date": "2026-12-22"
           },
@@ -549915,23 +549967,23 @@
             "date": "2026-12-22"
           },
           {
-            "pair": "sp500_us10y",
-            "label": "S&P 500 / 美國10年期殖利率",
-            "correlation": 0.466544,
-            "samples": 20,
-            "date": "2026-12-21"
-          },
-          {
             "pair": "nasdaq_us10y",
             "label": "Nasdaq / 美國10年期殖利率",
-            "correlation": 0.458459,
+            "correlation": 0.584068,
             "samples": 20,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "sox_us10y",
             "label": "費城半導體 / 美國10年期殖利率",
-            "correlation": 0.419025,
+            "correlation": 0.496138,
+            "samples": 20,
+            "date": "2026-12-22"
+          },
+          {
+            "pair": "sp500_us10y",
+            "label": "S&P 500 / 美國10年期殖利率",
+            "correlation": 0.466544,
             "samples": 20,
             "date": "2026-12-21"
           },
@@ -549945,28 +549997,21 @@
           {
             "pair": "taiex_us10y",
             "label": "加權指數 / 美國10年期殖利率",
-            "correlation": 0.223059,
+            "correlation": 0.223058,
             "samples": 20,
             "date": "2026-12-22"
           },
           {
             "pair": "sox_dxy",
             "label": "費城半導體 / 美元指數",
-            "correlation": 0.209174,
+            "correlation": 0.110589,
             "samples": 20,
-            "date": "2026-12-21"
-          },
-          {
-            "pair": "nasdaq_dxy",
-            "label": "Nasdaq / 美元指數",
-            "correlation": 0.066217,
-            "samples": 20,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "taiex_dxy",
             "label": "加權指數 / 美元指數",
-            "correlation": 0.047777,
+            "correlation": 0.046462,
             "samples": 20,
             "date": "2026-12-22"
           }
@@ -550017,14 +550062,21 @@
           {
             "pair": "dow_dxy",
             "label": "道瓊 / 美元指數",
-            "correlation": -0.235651,
+            "correlation": -0.235521,
             "samples": 20,
             "date": "2026-12-21"
           },
           {
+            "pair": "nasdaq_dxy",
+            "label": "Nasdaq / 美元指數",
+            "correlation": -0.092839,
+            "samples": 20,
+            "date": "2026-12-22"
+          },
+          {
             "pair": "sp500_dxy",
             "label": "S&P 500 / 美元指數",
-            "correlation": -0.023017,
+            "correlation": -0.022667,
             "samples": 20,
             "date": "2026-12-21"
           }
@@ -550070,16 +550122,16 @@
           {
             "pair": "sox_us10y",
             "label": "費城半導體 / 美國10年期殖利率",
-            "correlation": 0.488977,
+            "correlation": 0.494145,
             "samples": 60,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "nasdaq_us10y",
             "label": "Nasdaq / 美國10年期殖利率",
-            "correlation": 0.46805,
+            "correlation": 0.478943,
             "samples": 60,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "sp500_us10y",
@@ -550105,9 +550157,9 @@
           {
             "pair": "sox_dxy",
             "label": "費城半導體 / 美元指數",
-            "correlation": 0.200705,
+            "correlation": 0.206888,
             "samples": 60,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "taiex_us10y",
@@ -550126,16 +550178,16 @@
           {
             "pair": "taiex_dxy",
             "label": "加權指數 / 美元指數",
-            "correlation": 0.090756,
+            "correlation": 0.090344,
             "samples": 60,
             "date": "2026-12-22"
           },
           {
             "pair": "nasdaq_dxy",
             "label": "Nasdaq / 美元指數",
-            "correlation": 0.076567,
+            "correlation": 0.08268,
             "samples": 60,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           }
         ],
         "negative": [
@@ -550184,14 +550236,14 @@
           {
             "pair": "dow_dxy",
             "label": "道瓊 / 美元指數",
-            "correlation": -0.257922,
+            "correlation": -0.257731,
             "samples": 60,
             "date": "2026-12-21"
           },
           {
             "pair": "sp500_dxy",
             "label": "S&P 500 / 美元指數",
-            "correlation": -0.021901,
+            "correlation": -0.021549,
             "samples": 60,
             "date": "2026-12-21"
           }
@@ -550251,16 +550303,16 @@
           {
             "pair": "sox_us10y",
             "label": "費城半導體 / 美國10年期殖利率",
-            "correlation": 0.29811,
+            "correlation": 0.300825,
             "samples": 120,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "nasdaq_us10y",
             "label": "Nasdaq / 美國10年期殖利率",
-            "correlation": 0.222548,
+            "correlation": 0.223203,
             "samples": 120,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "sp500_us10y",
@@ -550279,9 +550331,9 @@
           {
             "pair": "sox_dxy",
             "label": "費城半導體 / 美元指數",
-            "correlation": 0.061916,
+            "correlation": 0.044341,
             "samples": 120,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           }
         ],
         "negative": [
@@ -550330,30 +550382,30 @@
           {
             "pair": "dow_dxy",
             "label": "道瓊 / 美元指數",
-            "correlation": -0.269978,
+            "correlation": -0.269848,
             "samples": 120,
             "date": "2026-12-21"
           },
           {
             "pair": "sp500_dxy",
             "label": "S&P 500 / 美元指數",
-            "correlation": -0.112602,
+            "correlation": -0.112405,
             "samples": 120,
             "date": "2026-12-21"
           },
           {
             "pair": "taiex_dxy",
             "label": "加權指數 / 美元指數",
-            "correlation": -0.066256,
+            "correlation": -0.066573,
             "samples": 120,
             "date": "2026-12-22"
           },
           {
             "pair": "nasdaq_dxy",
             "label": "Nasdaq / 美元指數",
-            "correlation": -0.05672,
+            "correlation": -0.063323,
             "samples": 120,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "dow_us10y",
@@ -550418,9 +550470,9 @@
           {
             "pair": "sox_us10y",
             "label": "費城半導體 / 美國10年期殖利率",
-            "correlation": 0.070421,
+            "correlation": 0.06838,
             "samples": 252,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           }
         ],
         "negative": [
@@ -550469,23 +550521,23 @@
           {
             "pair": "dow_dxy",
             "label": "道瓊 / 美元指數",
-            "correlation": -0.298148,
+            "correlation": -0.298094,
             "samples": 252,
             "date": "2026-12-21"
           },
           {
             "pair": "sp500_dxy",
             "label": "S&P 500 / 美元指數",
-            "correlation": -0.246666,
+            "correlation": -0.246583,
             "samples": 252,
             "date": "2026-12-21"
           },
           {
             "pair": "nasdaq_dxy",
             "label": "Nasdaq / 美元指數",
-            "correlation": -0.212554,
+            "correlation": -0.213598,
             "samples": 252,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "dow_us10y",
@@ -550497,16 +550549,16 @@
           {
             "pair": "taiex_dxy",
             "label": "加權指數 / 美元指數",
-            "correlation": -0.151723,
+            "correlation": -0.151918,
             "samples": 252,
             "date": "2026-12-22"
           },
           {
             "pair": "sox_dxy",
             "label": "費城半導體 / 美元指數",
-            "correlation": -0.10592,
+            "correlation": -0.106081,
             "samples": 252,
-            "date": "2026-12-21"
+            "date": "2026-12-22"
           },
           {
             "pair": "sp500_us10y",
@@ -550516,18 +550568,18 @@
             "date": "2026-12-21"
           },
           {
+            "pair": "nasdaq_us10y",
+            "label": "Nasdaq / 美國10年期殖利率",
+            "correlation": -0.016331,
+            "samples": 252,
+            "date": "2026-12-22"
+          },
+          {
             "pair": "taiex_us10y",
             "label": "加權指數 / 美國10年期殖利率",
             "correlation": -0.014037,
             "samples": 252,
             "date": "2026-12-22"
-          },
-          {
-            "pair": "nasdaq_us10y",
-            "label": "Nasdaq / 美國10年期殖利率",
-            "correlation": -0.013991,
-            "samples": 252,
-            "date": "2026-12-21"
           }
         ]
       }
@@ -550593,32 +550645,32 @@
       "dxy": [
         {
           "lag": -5,
-          "correlation": 0.005741,
+          "correlation": 0.00553,
           "samples": 252
         },
         {
           "lag": -4,
-          "correlation": -0.018576,
+          "correlation": -0.018419,
           "samples": 252
         },
         {
           "lag": -3,
-          "correlation": 0.084089,
+          "correlation": 0.084388,
           "samples": 252
         },
         {
           "lag": -2,
-          "correlation": -0.00444,
+          "correlation": -0.004415,
           "samples": 252
         },
         {
           "lag": -1,
-          "correlation": 0.005443,
+          "correlation": 0.005656,
           "samples": 252
         },
         {
           "lag": 0,
-          "correlation": -0.151723,
+          "correlation": -0.151918,
           "samples": 252
         },
         {
@@ -559283,6 +559335,13 @@
         "sign_reversal": true
       },
       {
+        "pair": "nasdaq_us10y",
+        "correlation_20": 0.584068,
+        "correlation_120": 0.223203,
+        "difference": 0.360865,
+        "sign_reversal": false
+      },
+      {
         "pair": "taiex_dow",
         "correlation_20": 0.610422,
         "correlation_120": 0.322178,
@@ -559311,52 +559370,31 @@
         "sign_reversal": false
       },
       {
-        "pair": "nasdaq_us10y",
-        "correlation_20": 0.458459,
-        "correlation_120": 0.222548,
-        "difference": 0.235911,
+        "pair": "taiex_nasdaq",
+        "correlation_20": 0.750887,
+        "correlation_120": 0.532601,
+        "difference": 0.218286,
         "sign_reversal": false
       },
       {
-        "pair": "taiex_nasdaq",
-        "correlation_20": 0.750886,
-        "correlation_120": 0.532601,
-        "difference": 0.218285,
+        "pair": "sox_us10y",
+        "correlation_20": 0.496138,
+        "correlation_120": 0.300825,
+        "difference": 0.195313,
         "sign_reversal": false
       },
       {
         "pair": "taiex_sox",
-        "correlation_20": 0.727912,
+        "correlation_20": 0.727911,
         "correlation_120": 0.550623,
-        "difference": 0.177289,
-        "sign_reversal": false
-      },
-      {
-        "pair": "sox_dxy",
-        "correlation_20": 0.209174,
-        "correlation_120": 0.061916,
-        "difference": 0.147258,
-        "sign_reversal": false
-      },
-      {
-        "pair": "nasdaq_dxy",
-        "correlation_20": 0.066217,
-        "correlation_120": -0.05672,
-        "difference": 0.122937,
-        "sign_reversal": true
-      },
-      {
-        "pair": "sox_us10y",
-        "correlation_20": 0.419025,
-        "correlation_120": 0.29811,
-        "difference": 0.120915,
+        "difference": 0.177288,
         "sign_reversal": false
       },
       {
         "pair": "taiex_dxy",
-        "correlation_20": 0.047777,
-        "correlation_120": -0.066256,
-        "difference": 0.114033,
+        "correlation_20": 0.046462,
+        "correlation_120": -0.066573,
+        "difference": 0.113035,
         "sign_reversal": true
       },
       {
@@ -559375,16 +559413,16 @@
       },
       {
         "pair": "sp500_dxy",
-        "correlation_20": -0.023017,
-        "correlation_120": -0.112602,
-        "difference": 0.089585,
+        "correlation_20": -0.022667,
+        "correlation_120": -0.112405,
+        "difference": 0.089738,
         "sign_reversal": false
       },
       {
         "pair": "taiex_us10y",
-        "correlation_20": 0.223059,
+        "correlation_20": 0.223058,
         "correlation_120": 0.135751,
-        "difference": 0.087308,
+        "difference": 0.087307,
         "sign_reversal": false
       },
       {
@@ -559402,6 +559440,13 @@
         "sign_reversal": false
       },
       {
+        "pair": "sox_dxy",
+        "correlation_20": 0.110589,
+        "correlation_120": 0.044341,
+        "difference": 0.066248,
+        "sign_reversal": false
+      },
+      {
         "pair": "nasdaq_vix",
         "correlation_20": -0.941735,
         "correlation_120": -0.88051,
@@ -559410,9 +559455,16 @@
       },
       {
         "pair": "dow_dxy",
-        "correlation_20": -0.235651,
-        "correlation_120": -0.269978,
+        "correlation_20": -0.235521,
+        "correlation_120": -0.269848,
         "difference": 0.034327,
+        "sign_reversal": false
+      },
+      {
+        "pair": "nasdaq_dxy",
+        "correlation_20": -0.092839,
+        "correlation_120": -0.063323,
+        "difference": -0.029516,
         "sign_reversal": false
       },
       {
@@ -570459,7 +570511,11 @@
         },
         {
           "date": "2026-12-21",
-          "value": 106.144997
+          "value": 106.160004
+        },
+        {
+          "date": "2026-12-22",
+          "value": 106.125999
         }
       ],
       "sp500": [
@@ -581295,7 +581351,11 @@
         },
         {
           "date": "2026-12-21",
-          "value": 25017.283203
+          "value": 25017.279297
+        },
+        {
+          "date": "2026-12-22",
+          "value": 24745.980469
         }
       ],
       "dow": [
@@ -592131,7 +592191,11 @@
         },
         {
           "date": "2026-12-21",
-          "value": 10125.616211
+          "value": 10125.620117
+        },
+        {
+          "date": "2026-12-22",
+          "value": 9662.634766
         }
       ],
       "vix": [
@@ -603076,6 +603140,10 @@
         {
           "date": "2026-12-21",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.011
         }
       ]
     },
@@ -656517,16 +656585,16 @@
       "foreign_net_100m": -158.109,
       "foreign_20d_sum_100m": -2415.441,
       "usdtwd": 33.12,
-      "dxy": 106.145,
+      "dxy": 106.16,
       "vix": 17.0,
       "vix_change_pct": -2.243,
       "sp500": 7349.16,
       "sp500_change_pct": 0.655,
-      "nasdaq": 25017.283,
+      "nasdaq": 25017.279,
       "nasdaq_change_pct": 0.519,
       "dow": 49799.828,
       "dow_change_pct": 0.454,
-      "sox": 10125.616,
+      "sox": 10125.62,
       "sox_change_pct": -0.675,
       "outflow_pressure_score": null,
       "market_temperature": null,
